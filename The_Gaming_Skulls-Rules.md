@@ -2,7 +2,7 @@ The_Gaming_Skulls Rules
 
 * Read the rules: Familiarize yourself with the chat rules before participating. 
 * Age restriction: Use the !rated command if you're underage. 
- Gaming with the streamer: Type !MP to play with the streamer, but no one-time players are allowed. 
+* Gaming with the streamer: Type !MP to play with the streamer, but no one-time players are allowed. 
 * Follow the channel: Use the !Follow command to follow the channel. 
 * No backseat gaming: Refrain from giving advice or helping during gameplay. 
 * Link permission: Ask permission before posting links in the chat. 
