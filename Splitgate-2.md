@@ -36,7 +36,6 @@ Rapid Recharge (Perk 1): Keeps your equipment cycling — great for grenades or 
 Sprint Reload (Perk 1): Allows reloading while sprinting — minimal downtime.
 
 Super Fit (Perk 2): Reduces cooldown of Aeros Rush ability — improves ability uptime. 
-[Dot Esports](https://dotesports.com/splitgate/news/all-perks-in-splitgate-2?utm_source=chatgpt.com)
 
 Hustle (Perk 2): Increases movement speed while sprinting — helps reposition faster between fights. 
 
@@ -51,7 +50,6 @@ Rapid Recharge (Perk 1): Standard across factions — reloads equipment faster.
 Tracker (Perk 1): Shots fired at you briefly mark your attackers — crucial for countering flankers. 
 
 Unblinking (Perk 2): Shortens cooldown on Hypersight ability — more frequent vision utility. 
-[Dot Esports](https://dotesports.com/splitgate/news/all-perks-in-splitgate-2?utm_source=chatgpt.com)
 
 Eye for Equipment (Perk 2): Highlights enemies’ gear or portals through walls — improves tactical awareness. 
 
