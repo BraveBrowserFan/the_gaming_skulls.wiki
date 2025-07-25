@@ -38,14 +38,14 @@ Preferred Loadout: Sprinter SMG (fastest fire rate in game, S‑tier) paired wit
 ----
 
 Equipment: Shock Disk stun + Blitz for aggressive entry; perks like Quick Draw + Hustle or Quick Ability to maintain speed and rapid draws
-
+----
 Meridian (Best for consistent DPS and team utility)
 Role: Balanced class featuring Hypersight (reveals enemies through walls) and Wellness passive (fast health regen for you and teammates) 
 
 Top DPS Weapon: Synapse AR — highest fire rate with exceptional accuracy and recoil control, making it the most efficient weapon for sustained output 
 
 Meta perks & equipment: Pair Synapse with Time Dome equipment to slow enemies and speed up allies (boosting DPS in duels)
-
+----
 Sabrask (High-firepower burst damage specialist)
 Role: A brute-force faction centered on raw damage and strategic smart-wall deployment; passive “Fortitude” accelerates gear recharge for the team 
 
@@ -62,7 +62,7 @@ Equipment & perks:
 Arena: Sandstorm Grenade (obscures vision) + perks like Ammo Now and Better Smart Wall.
 
 Battle Royale: Proximity Mine plus Heavy Punch and Ammo Recycle for kill momentum and sustain
-
+---
 Faction | Top Perks | Effect
 -- | -- | --
 Aeros | Speedy Slayer, Slide, Hustle, Rapid Recharge, Better Rush | Grants faster movement, slide boost, quicker ability refresh
