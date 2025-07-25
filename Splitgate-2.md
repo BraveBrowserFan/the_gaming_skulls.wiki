@@ -30,12 +30,10 @@ Team Deathmatch
 
 -----
 
-Bonus: Aeros Class (Ultra‑aggressive close‑range DPS)
+Aeros Class (Ultra‑aggressive close‑range DPS)
 Role: Speed/mobility focused; ability = jetpack dash, passive = Taskmaster (faster ability CD) 
 
 Preferred Loadout: Sprinter SMG (fastest fire rate in game, S‑tier) paired with Blitz shotgun for FTP one‑shot potential 
-
-----
 
 Equipment: Shock Disk stun + Blitz for aggressive entry; perks like Quick Draw + Hustle or Quick Ability to maintain speed and rapid draws
 ----
@@ -45,7 +43,7 @@ Role: Balanced class featuring Hypersight (reveals enemies through walls) and We
 Top DPS Weapon: Synapse AR — highest fire rate with exceptional accuracy and recoil control, making it the most efficient weapon for sustained output 
 
 Meta perks & equipment: Pair Synapse with Time Dome equipment to slow enemies and speed up allies (boosting DPS in duels)
-----
+
 Sabrask (High-firepower burst damage specialist)
 Role: A brute-force faction centered on raw damage and strategic smart-wall deployment; passive “Fortitude” accelerates gear recharge for the team 
 
