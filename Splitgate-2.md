@@ -28,6 +28,16 @@ Hot Zone
 Splitball
 Team Deathmatch
 
+Weapon | Faction | Class | DPS Role
+-- | -- | -- | --
+Synapse | Meridian | Assault Rifle | Top‑tier fire‑rate & precision
+Trailblazer | Sabrask | Assault Rifle | High damage TTK at mid‑range
+Sprinter | Aeros | SMG | Peak DPS in aggressive close combat
+Phasma | Meridian | SMG | Consistent, accurate high DPS
+Rattler | Sabrask | SMG | Scales in longer sprays
+Hyperline | Meridian | Carbine | Fast semi-auto burst damage
+Blitz | Aeros | Shotgun | Good burst DPS in tight quarters
+
 Perks Overview by Faction (focus on DPS/support)
 
 Aeros (Mobility/Speed class)
