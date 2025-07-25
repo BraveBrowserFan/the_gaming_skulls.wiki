@@ -36,7 +36,7 @@ Role: Speed/mobility focused; ability = jetpack dash, passive = Taskmaster (fast
 Preferred Loadout: Sprinter SMG (fastest fire rate in game, S‑tier) paired with Blitz shotgun for FTP one‑shot potential 
 
 Equipment: Shock Disk stun + Blitz for aggressive entry; perks like Quick Draw + Hustle or Quick Ability to maintain speed and rapid draws
-----
+
 Meridian (Best for consistent DPS and team utility)
 Role: Balanced class featuring Hypersight (reveals enemies through walls) and Wellness passive (fast health regen for you and teammates) 
 
