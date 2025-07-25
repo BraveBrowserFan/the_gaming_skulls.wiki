@@ -30,6 +30,8 @@ Team Deathmatch
 
 -----
 
+Aeros (Mobility-focused class)
+
 Faction | Top Perks | Effect
 -- | -- | --
 Aeros | Speedy Slayer, Slide, Hustle, Rapid Recharge, Better Rush | Grants faster movement, slide boost, quicker ability refresh
