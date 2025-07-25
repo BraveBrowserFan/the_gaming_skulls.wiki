@@ -60,7 +60,7 @@ Equipment & perks:
 Arena: Sandstorm Grenade (obscures vision) + perks like Ammo Now and Better Smart Wall.
 
 Battle Royale: Proximity Mine plus Heavy Punch and Ammo Recycle for kill momentum and sustain
----
+
 Faction | Top Perks | Effect
 -- | -- | --
 Aeros | Speedy Slayer, Slide, Hustle, Rapid Recharge, Better Rush | Grants faster movement, slide boost, quicker ability refresh
