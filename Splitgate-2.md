@@ -28,68 +28,57 @@ Hot Zone
 Splitball
 Team Deathmatch
 
------
+Perks Overview by Faction (focus on DPS/support)
 
-Aeros Class (Ultra‑aggressive close‑range DPS)
-Role: Speed/mobility focused; ability = jetpack dash, passive = Taskmaster (faster ability CD) 
+Aeros (Mobility/Speed class)
+Rapid Recharge (Perk 1): Keeps your equipment cycling — great for grenades or movement tools. 
 
-Preferred Loadout: Sprinter SMG (fastest fire rate in game, S‑tier) paired with Blitz shotgun for FTP one‑shot potential 
+Sprint Reload (Perk 1): Allows reloading while sprinting — minimal downtime.
 
-Equipment: Shock Disk stun + Blitz for aggressive entry; perks like Quick Draw + Hustle or Quick Ability to maintain speed and rapid draws
+Super Fit (Perk 2): Reduces cooldown of Aeros Rush ability — improves ability uptime. 
+[Dot Esports](https://dotesports.com/splitgate/news/all-perks-in-splitgate-2?utm_source=chatgpt.com)
 
-Meridian (Best for consistent DPS and team utility)
-Role: Balanced class featuring Hypersight (reveals enemies through walls) and Wellness passive (fast health regen for you and teammates) 
+Hustle (Perk 2): Increases movement speed while sprinting — helps reposition faster between fights. 
 
-Top DPS Weapon: Synapse AR — highest fire rate with exceptional accuracy and recoil control, making it the most efficient weapon for sustained output 
+Best for DPS support:
 
-Meta perks & equipment: Pair Synapse with Time Dome equipment to slow enemies and speed up allies (boosting DPS in duels)
+Sprint Reload + High movement perks — help keep shooting and moving seamlessly, though less direct damage boost than other factions.
 
-Sabrask (High-firepower burst damage specialist)
-Role: A brute-force faction centered on raw damage and strategic smart-wall deployment; passive “Fortitude” accelerates gear recharge for the team 
+Meridian (Recon/Utility class)
 
-Top DPS Weapon: Trailblazer AR — deals heavy damage per shot with solid range, perfect for burst engagements 
+Rapid Recharge (Perk 1): Standard across factions — reloads equipment faster. 
 
-Secondary/SMG (Arena vs BR):
+Tracker (Perk 1): Shots fired at you briefly mark your attackers — crucial for countering flankers. 
 
-Arena: Goliath pistol is precise and hard-hitting.
+Unblinking (Perk 2): Shortens cooldown on Hypersight ability — more frequent vision utility. 
+[Dot Esports](https://dotesports.com/splitgate/news/all-perks-in-splitgate-2?utm_source=chatgpt.com)
 
-BR: Rattler SMG ramps fire rate over time for shredding groups of enemies in sustained fights.
+Eye for Equipment (Perk 2): Highlights enemies’ gear or portals through walls — improves tactical awareness. 
 
-Equipment & perks:
+DPS-related combos:
 
-Arena: Sandstorm Grenade (obscures vision) + perks like Ammo Now and Better Smart Wall.
+Tracker + Unblinking enhances your awareness and lets you plan firefights more safely, indirectly boosting uptime and damage potential.
 
-Battle Royale: Proximity Mine plus Heavy Punch and Ammo Recycle for kill momentum and sustain
+Eye for Equipment + Rapid Recharge helps reveal portals/equipment and stay stocked—good for finding fights.
 
-Faction | Top Perks | Effect
--- | -- | --
-Aeros | Speedy Slayer, Slide, Hustle, Rapid Recharge, Better Rush | Grants faster movement, slide boost, quicker ability refresh
-Sabrask | Ammo Now, Better Smart Wall | Quicker reloads; stronger, more resilient Smart Wall
-Meridian | Better Smart Wall, Tuff Gear, Gear Upgrade, Firewall | Enhances utility gear & wall placement; optionally healing/support strength
+Sabrask (Strength/Fighter class)
+Rapid Recharge (Perk 1): Equipment recharges faster — keeps grenades, smart wall, etc., up more often so you can stay in fights longer. 
 
-Best Perks by Class
+Ammo Recycle (Perk 1): Grants extra reserve ammo on kills — more bullets, more sustained firing. 
+Dot Esports
 
-Class | Best Perks | Ideal Role
--- | -- | --
-Aeros | Speedy Slayer, Slide, Better Rush, Hustle | Flanker, high-mobility duelist
-Sabrask | Ammo Now, Better Smart Wall, Reinforced | Frontline tank / zone control
-Meridian | Better Smart Wall, Firewall, Tuff Gear | Support/utility, defensive lockdown
+Rapid Deployment (Perk 2): Shorter cooldown on Smart Wall ability — allows faster placement of cover or flank barriers. 
 
-BEST DPS CLASS: AEROS
-Why?
-Aeros combines speed, high burst damage, and portal agility, letting you melt targets before they can react.
+Heavy Punch (Perk 2): Increased melee damage — not DPS in firing sense, but improves close-range elimination speed. 
 
-Perk | Why It’s Good for DPS
--- | --
-Speedy Slayer | Boosts movement → lets you stay alive and close gaps for damage
-Better Rush | Extends Rush ability → helps chase or escape during fights
-Rapid Recharge | Reduces ability cooldowns → more uptime on mobility/damage tools
-Hustle (optional) | Faster weapon swap/reload → smooth DPS chaining
+Best “DPS‑enhancing” combos:
 
-Weapon | Why it Shreds
--- | --
-SMG | Fast TTK (Time-to-Kill), especially in close quarters — pairs great with mobility perks
-Burst Rifle | High burst damage — melts shields fast if you hit your shots
-Shotgun | Close-range finisher — insane with slide/Rush engages
-Battle Rifle | Versatile mid-range DPS — great tap damage + consistent output
+Ammo Recycle + Rapid Deployment for continuous firepower and tactical wall support.
 
+Rapid Recharge + Ammo Recycle if you lean on equipment + long gun fights.
+
+Examples from community builds:
+
+In Arena mode, Ammo Now (similar to Rapid Recharge concept) and Better Smart Wall were favored. 
+
+For Battle Royale, the preferred combo was Heavy Punch and Ammo Recycle, for aggressive kill chains.
