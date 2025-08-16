@@ -14,89 +14,32 @@ L   = Vertical Lift / Inserter
 F   = Fluid Tank
 PK  = Packaging / Bottling / Canister Machine
 
-🟢 Level 1 – Basic Ingots & Plates
-Grid 8x8
-
-  1 2 3 4 5 6 7 8
-1 L L L L L L L L   ← Vertical lifts to Level 2
-2 S S S S S S S S   ← Smelters (Iron, Copper, Limestone, Coal, Caterium)
-3 C C C C C C C C   ← Constructors (Plates, Rods, Sheets, Quickwire)
-4 [Iron] [Copper] [Concrete] [Coal] [Caterium] [ ] [ ] [ ]   ← Storage
-
-<h1 class="western"><strong>🟡 Level 2 – Intermediate Components
-&amp; Chemicals</strong></h1>
-<pre class="western"><code class="western">Grid 10x10</code>
-
-<code class="western">  </code><code class="western">1 2 3 4 5 6 7 8 9 10</code>
-<code class="western">1 L L L L L L L L L L   ← Input from Level 1</code>
-<code class="western">2 S S S S S S S S S S   ← Smelters &amp; Refineries (Steel, Aluminum, Ficsite, Petroleum)</code>
-<code class="western">3 C C C C C C C C C C   ← Constructors (Plates, Casings, Trigons, Polymers)</code>
-<code class="western">4 R R R R R R R R R R   ← Chemical / Fuel Processing</code>
-<code class="western">5 F F F F F F F F F F   ← Fluid Tanks</code>
-<code class="western">6 C C C C C C C C C C   ← Modular Frames, Rotors, Stators, Motors, Heat Sinks</code>
-<code class="western">7 [Steel] [Aluminum] [Ficsite] [Plastic] [Fuel] [Parts] [ ] [ ] [ ] [ ]  ← Storage</code>
-<code class="western">8 L L L L L L L L L L   ← Lifts to Level 3</code></pre><p>
-<strong>Notes:</strong></p>
-<ul>
-	<li><p>Row 1 receives inputs from Level 1 lifts.</p></li>
-	<li><p>Row 8 lifts outputs to Level 3 machines.</p></li>
-</ul>
-<hr/>
-
-<h1 class="western"><strong>🔴 Level 3 – Advanced Tech, Nuclear &amp;
-Ammo</strong></h1>
-<pre class="western"><code class="western">Grid 10x12</code>
-
-<code class="western"> </code><code class="western">1 2 3 4 5 6 7 8 9 10 11 12</code>
-<code class="western">1 L L L L L L L L L L L L   ← Input from Level 2</code>
-<code class="western">2 C C C C C C C C C C C C   ← Electronics (Wire → Circuit Boards → AI Limiter)</code>
-<code class="western">3 C C C C C C C C C C C C   ← Computers → Supercomputers → Neural Processors</code>
-<code class="western">4 S S S S S S S S S S S S   ← Nuclear: Uranium / Plutonium → Fuel Rods</code>
-<code class="western">5 R R R R R R R R R R R R   ← Ammo Production</code>
-<code class="western">6 C C C C C C C C C C C C   ← Rocket Modules</code>
-<code class="western">7 [Electronics] [Quantum/Alien] [Nuclear] [Ammo] [Rocket Modules] [ ] [ ] [ ] [ ] [ ] [ ] [ ]</code>
-<code class="western">8 L L L L L L L L L L L L   ← Lifts to Level 4</code></pre><p>
-<strong>Notes:</strong></p>
-<ul>
-	<li><p>Row 1 receives Level 2 outputs.</p></li>
-	<li><p>Row 8 lifts items to packaging level.</p></li>
-</ul>
-<hr/>
-
-<h1 class="western"><strong>🟣 Level 4 – Packaging Level</strong></h1>
-<pre class="western"><code class="western">Grid 10x12</code>
-
-<code class="western"> </code><code class="western">1 2 3 4 5 6 7 8 9 10 11 12</code>
-<code class="western">1 L L L L L L L L L L L L   ← Input from Level 3</code>
-<code class="western">2 PK PK PK PK PK PK PK PK PK PK PK PK   ← Package liquids</code>
-<code class="western">3 PK PK PK PK PK PK PK PK PK PK PK PK   ← Package powders</code>
-<code class="western">4 PK PK PK PK PK PK PK PK PK PK PK PK   ← Package solids</code>
-<code class="western">5 PK PK PK PK PK PK PK PK PK PK PK PK   ← Package quantum/alien items</code>
-<code class="western">6 [Packaged Fluids] [Packaged Powders] [Packaged Solids] [Packaged Alien/Quantum] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]   ← Storage</code></pre><p>
-<strong>Notes:</strong></p>
-<ul>
-	<li><p>Row 1 lifts items directly from Level 3.</p></li>
-	<li><p>Columns are dedicated per type to avoid congestion.</p></li>
-</ul>
-<hr/>
-
-<h1 class="western"><strong>🌐 Base Overview</strong></h1>
-
-Level | Purpose | Connectors
--- | -- | --
-1 | Basic Ingots 				& Plates | Lifts (Row 				1) → Level 2
-2 | Intermediate 				Components & Chemicals | Inputs: Row 				1 from L1; Outputs: Row 8 to L3
-3 | Advanced 				Tech, Nuclear, Ammo | Inputs: Row 				1 from L2; Outputs: Row 8 to L4
-4 | Packaging | Inputs: Row 				1 from L3; Outputs: Row 6 storage
-
-
-<p><strong>Design Principles:</strong></p>
-<ul>
-	<li><p>Fully vertical flows; no belts.</p></li>
-	<li><p>Each machine occupies one grid cell; storage adjacent.</p></li>
-	<li><p>Zones per floor: Level 1 = Ingots, Level 2 = Intermediate,
-	Level 3 = Advanced, Level 4 = Packaging.</p></li>
-	<li><p>Expandable: add rows/columns, extra lifts per column.</p></li>
-</ul>
-</body>
-</html>
+Column:    1   2   3   4   5   6   7   8   9   10  11  12
+-----------------------------------------------------------
+Lvl4 PK   PK  PK  PK  PK  PK  PK  PK  PK  PK  PK  PK
+Lvl4 PK   PK  PK  PK  PK  PK  PK  PK  PK  PK  PK  PK
+Lvl4 PK   PK  PK  PK  PK  PK  PK  PK  PK  PK  PK  PK
+Lvl4 PK   PK  PK  PK  PK  PK  PK  PK  PK  PK  PK  PK
+Lvl4 [Packaged Fluids] [Packaged Powders] [Packaged Solids] [Packaged Alien/Quantum] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ]
+-----------------------------------------------------------
+Lvl3 L   L   L   L   L   L   L   L   L   L   L   L
+Lvl3 C   C   C   C   C   C   C   C   C   C   C   C
+Lvl3 C   C   C   C   C   C   C   C   C   C   C   C
+Lvl3 S   S   S   S   S   S   S   S   S   S   S   S
+Lvl3 R   R   R   R   R   R   R   R   R   R   R   R
+Lvl3 C   C   C   C   C   C   C   C   C   C   C   C
+Lvl3 [Electronics] [Quantum/Alien] [Nuclear] [Ammo] [Rocket Modules] [ ] [ ] [ ] [ ] [ ] [ ] [ ]
+-----------------------------------------------------------
+Lvl2 L   L   L   L   L   L   L   L   L   L
+Lvl2 S   S   S   S   S   S   S   S   S   S
+Lvl2 C   C   C   C   C   C   C   C   C   C
+Lvl2 R   R   R   R   R   R   R   R   R   R
+Lvl2 F   F   F   F   F   F   F   F   F   F
+Lvl2 C   C   C   C   C   C   C   C   C   C
+Lvl2 [Steel] [Aluminum] [Ficsite] [Plastic] [Fuel] [Parts] [ ] [ ] [ ] [ ]
+Lvl2 L   L   L   L   L   L   L   L   L   L
+-----------------------------------------------------------
+Lvl1 L   L   L   L   L   L   L   L
+Lvl1 S   S   S   S   S   S   S   S
+Lvl1 C   C   C   C   C   C   C   C
+Lvl1 [Iron] [Copper] [Concrete] [Coal] [Caterium] [ ] [ ] [ ]
