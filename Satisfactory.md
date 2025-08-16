@@ -1,6 +1,3 @@
-
-
-
 Satisfactory No-Belt Base – Full 4-Level Grid
 
 Legend:
