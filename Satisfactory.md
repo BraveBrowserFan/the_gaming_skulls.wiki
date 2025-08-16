@@ -14,16 +14,14 @@ L   = Vertical Lift / Inserter
 F   = Fluid Tank
 PK  = Packaging / Bottling / Canister Machine
 
-<code class="western">  </code><code class="western">1 2 3 4 5 6 7 8</code>
-<code class="western">1 L L L L L L L L   ← Vertical lifts to Level 2</code>
-<code class="western">2 S S S S S S S S   ← Smelters (Iron, Copper, Limestone, Coal, Caterium)</code>
-<code class="western">3 C C C C C C C C   ← Constructors (Plates, Rods, Sheets, Quickwire)</code>
-<code class="western">4 [Iron] [Copper] [Concrete] [Coal] [Caterium] [ ] [ ] [ ]   ← Storage</code></pre><p>
-<strong>Notes:</strong></p>
-<ul>
-	<li><p>Row 1 lifts all smelted outputs to Level 2.</p></li>
-</ul>
-<hr/>
+🟢 Level 1 – Basic Ingots & Plates
+Grid 8x8
+
+  1 2 3 4 5 6 7 8
+1 L L L L L L L L   ← Vertical lifts to Level 2
+2 S S S S S S S S   ← Smelters (Iron, Copper, Limestone, Coal, Caterium)
+3 C C C C C C C C   ← Constructors (Plates, Rods, Sheets, Quickwire)
+4 [Iron] [Copper] [Concrete] [Coal] [Caterium] [ ] [ ] [ ]   ← Storage
 
 <h1 class="western"><strong>🟡 Level 2 – Intermediate Components
 &amp; Chemicals</strong></h1>
