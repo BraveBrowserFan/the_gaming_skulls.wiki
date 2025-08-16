@@ -14,34 +14,6 @@ L   = Vertical Lift / Inserter
 F   = Fluid Tank
 PK  = Packaging / Bottling / Canister Machine
 
-<html>
-<head>
-	
-	<title></title>
-	<meta name="generator" content="LibreOffice 25.2.5.2 (Windows)"/>
-	<style type="text/css">
-		@page { size: 8.5in 11in; margin: 0.79in }
-		th p { font-weight: bold; orphans: 0; text-align: center; widows: 0; background: transparent }
-		td p { orphans: 0; widows: 0; background: transparent }
-		pre { background: transparent }
-		pre.western { font-family: "Liberation Mono", monospace; font-size: 10pt }
-		pre.cjk { font-size: 10pt; font-family: "NSimSun", monospace }
-		pre.ctl { font-family: "Liberation Mono", monospace; font-size: 10pt }
-		h1 { margin-bottom: 0.08in; background: transparent; page-break-after: avoid }
-		h1.western { font-family: "Liberation Serif", serif; font-weight: bold; font-size: 24pt }
-		h1.cjk { font-size: 24pt; font-family: "NSimSun"; font-weight: bold }
-		h1.ctl { font-family: "Lucida Sans"; font-size: 24pt; font-weight: bold }
-		p { line-height: 115%; margin-bottom: 0.1in; background: transparent }
-		code.western { font-family: "Liberation Mono", monospace }
-		code.cjk { font-family: "NSimSun", monospace }
-		code.ctl { font-family: "Liberation Mono", monospace }
-		strong { font-weight: bold }
-	</style>
-</head>
-<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><h1 class="western">
-<strong>🟢 Level 1 – Basic Ingots &amp; Plates</strong></h1>
-<pre class="western"><code class="western">Grid 8x8</code>
-
 <code class="western">  </code><code class="western">1 2 3 4 5 6 7 8</code>
 <code class="western">1 L L L L L L L L   ← Vertical lifts to Level 2</code>
 <code class="western">2 S S S S S S S S   ← Smelters (Iron, Copper, Limestone, Coal, Caterium)</code>
