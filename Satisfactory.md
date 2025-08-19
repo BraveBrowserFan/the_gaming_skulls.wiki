@@ -116,3 +116,4 @@ Train Depot -> feeds all raw material chests -> MK1 belts -> vertical spine to h
 Legend:
 ->    : Belt / horizontal flow
 v     : Vertical spine feeding machines above
+
