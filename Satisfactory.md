@@ -2,8 +2,8 @@
 
 L1 Machines                | L1 Output / Chest         | Belt Tier   | L2 Machines / Output                         | DDU
 -------------------------------------------------------------------------------------------------------------------------------
-🟦 Iron Ore Miner x2        │ 🟩 Iron Ingot [C1]        │ MK1 x2      │ 🟫 Smelter x2 → Neural-Quantum Processor x1 │ [DDU1]
-🟦 Copper Ore Miner x2      │ 🟩 Copper Ingot [C2]      │ MK1 x2      │ 🟥 Assembler x1 → Alien Power Matrix x1     │ [DDU2]
+* 🟦 Iron Ore Miner x2        │ 🟩 Iron Ingot [C1]        │ MK1 x2      │ 🟫 Smelter x2 → Neural-Quantum Processor x1 │ [DDU1]
+* 🟦 Copper Ore Miner x2      │ 🟩 Copper Ingot [C2]      │ MK1 x2      │ 🟥 Assembler x1 → Alien Power Matrix x1     │ [DDU2]
 🟦 Limestone Miner x3       │ 🟩 Concrete [C3]         │ MK2 x3      │ 🟪 Constructor x2 → Quantum Chip x1         │ [DDU3]
 🟦 Coal Miner x2            │ 🟩 Steel Ingot [C4]       │ MK2 x2      │ 🟪 Smelter x2 → Time Crystal x1             │ [DDU4]
 🟦 Caterium Ore Miner x2    │ 🟩 Caterium Ingot [C5]    │ MK3 x2      │ 🟪 Constructor x2 → Motor x2                 │ [DDU5]
