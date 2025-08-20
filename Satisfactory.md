@@ -17,7 +17,7 @@ MKx        = Belt tier (MK1–MK6)
 [Input %->Output %] = Machine throughput
 
 ================ LEVEL 3 – END GAME NODES (TOP) =================
-[N] Frame Node       [N] Ammo Node       [N] Fuel Rod Node
+* [N] Frame Node       [N] Ammo Node       [N] Fuel Rod Node
       |                  |                  |
       v                  v                  v
 [Node->S] Frame Chest [Node->S] Ammo Chest [Node->S] Fuel Rod Chest
