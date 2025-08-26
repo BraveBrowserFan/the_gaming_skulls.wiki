@@ -1,4 +1,39 @@
+* 🏗️ Legend (Flow Version)
 
+* Machines
+
+* S = Smelter
+* C = Constructor
+* A = Assembler
+* N = Manufacturer
+* F = Foundry
+* R = Refinery
+* B = Blender
+* P = Packager
+* H = HUB
+* M = MAM
+* W = Workshop
+* K = Craft Bench
+* X = AWESOME Sink
+
+* Power
+
+* U = Fuel Generator
+* B = Biomass Burner
+* C = Coal Generator
+
+* Storage & Depot
+
+* 📦 = Storage Chest
+* 🔒 = Personal Storage Locker
+* 🏭 = Industrial Storage
+* 📤 = Dimensional Depot Uploader
+* Resources / Logistics
+* M = Miner (on Node
+* B = Belt (horizontal)
+* L = Vertical Lift
+* Splt = Splitter
+* P = Pipe (fluids)
 
 * Outside Nodes & Mining:
 * Iron      Copper       Limestone       Oil          Coal         Water
