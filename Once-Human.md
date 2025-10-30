@@ -12,9 +12,7 @@ Once Human Guides and Tools
 [Specialization Tierlist - Once Human -Docs Google](https://docs.google.com/spreadsheets/d/12_d9DKNCkORRKe3vNrBfvlYsdlm9M6ejMaId8KqT7G8/edit?gid=86929957#gid=86929957)
 [Way of Winter Mods - Docs Google](https://docs.google.com/spreadsheets/d/1OMF1Jn1iGZBjqXfrkKGJLNG07fe4uwBMqG5n4bPpszc/edit?gid=1985726603#gid=1985726603)
 
-
-
-[Ohdex]https://ohdex.gg/(url)
+[Ohdex]ohdex([url](https://ohdex.gg/))
 
 [mapgenie](https://mapgenie.io/once-human/maps/nalcott)
 
