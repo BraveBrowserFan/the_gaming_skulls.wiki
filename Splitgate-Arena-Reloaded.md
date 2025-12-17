@@ -1,7 +1,15 @@
 [Splitgate Arena Reloaded - News](https://www.splitgate.com/news)
 
-<img width="200" height="26" alt="image" src="https://github.com/user-attachments/assets/1d410455-4a32-46c7-a87a-a994e342a075" />
-
+🌐
+🌐
+🌐
+🌐
+🌐
+🌐
+🌐
+🌐
+🌐
+🌐
 
 Faction
 
