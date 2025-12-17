@@ -1,16 +1,5 @@
 [Splitgate Arena Reloaded - News](https://www.splitgate.com/news)
 
-🌐
-🌐
-🌐
-🌐
-🌐
-🌐
-🌐
-🌐
-🌐
-🌐
-
 Faction
 
 Aeros
