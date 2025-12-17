@@ -1,3 +1,5 @@
+[Splitgate News](url)](https://www.splitgate.com/news/splitgate-arena-reloaded-launch-overview)
+
 Faction
 
 Aeros
@@ -90,3 +92,25 @@ Examples from community builds:
 In Arena mode, Ammo Now (similar to Rapid Recharge concept) and Better Smart Wall were favored. 
 
 For Battle Royale, the preferred combo was Heavy Punch and Ammo Recycle, for aggressive kill chains.
+
+---------------
+
+Game Modes
+
+I Play 
+
+* Classic Arena
+* Classic Takedown
+* Domination
+* Splitball
+* Team Deathmatch
+---------
+* King of the Hill
+* FFA Deathmatch
+* Arena (No Portals)
+* Team Fiesta
+* Team Swat
+* Shotty Snipers
+* FFA Gun Game
+* Ranked Arena
+* Custom Games
