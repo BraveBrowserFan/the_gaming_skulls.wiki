@@ -1,4 +1,4 @@
-[Splitgate Newsw](https://www.splitgate.com/news/splitgate-arena-reloaded-launch-overview)
+[Splitgate Arena Reloaded - News](https://www.splitgate.com/news)
 
 Faction
 
