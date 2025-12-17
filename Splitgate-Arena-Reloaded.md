@@ -54,7 +54,7 @@ Hustle (Perk 2): Increases movement speed while sprinting — helps reposition f
 Best for DPS support:
 
 Sprint Reload + High movement perks — help keep shooting and moving seamlessly, though less direct damage boost than other factions.
-
+---------
 Meridian (Recon/Utility class)
 
 Rapid Recharge (Perk 1): Standard across factions — reloads equipment faster. 
@@ -70,7 +70,7 @@ DPS-related combos:
 Tracker + Unblinking enhances your awareness and lets you plan firefights more safely, indirectly boosting uptime and damage potential.
 
 Eye for Equipment + Rapid Recharge helps reveal portals/equipment and stay stocked—good for finding fights.
-
+---------
 Sabrask (Strength/Fighter class)
 Rapid Recharge (Perk 1): Equipment recharges faster — keeps grenades, smart wall, etc., up more often so you can stay in fights longer. 
 
