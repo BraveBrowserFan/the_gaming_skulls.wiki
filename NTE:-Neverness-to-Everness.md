@@ -45,5 +45,56 @@ High AoE clear + boss burst
 
 👉 Probably the strongest general DPS comp right now.
 
+🔥 Top 4 DPS Picks
+1️⃣ Zero (MC) – Cosmos Element
+
+Extremely strong burst potential
+
+Scales very well with investment
+
+Flexible in multiple team comps
+
+Excellent in late-game content
+
+👉 Best overall DPS on your list.
+
+2️⃣ Hotori – Cosmos Element
+
+High consistent damage
+
+Strong AoE pressure
+
+Great synergy with Cosmos supports
+
+👉 Very reliable carry for most content.
+
+3️⃣ Sakiri – Incantation Element
+
+Powerful skill cycling
+
+Strong single-target burst
+
+Good scaling with proper setup
+
+👉 Strong boss killer.
+
+4️⃣ Lacrimosa – Chaos Element
+
+Solid damage ceiling
+
+Good debuff synergy
+
+Strong in properly built Chaos teams
+
+👉 Needs team support but hits hard.
+
+⚖️ Just Outside Top 4
+
+Baicang – Good but more situational
+
+Fadia – More utility-oriented
+
+Nanally – Balanced but not top-tier DPS
+
 --------
 
