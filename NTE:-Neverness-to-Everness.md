@@ -16,6 +16,10 @@ Mint / Fadia — Sub DPS or AoE
 
 Nanally is one of the strongest Anima DPS with multi-hit combos + time stop damage bursts
 
+If you're picking the best 4 S-tier overall (with boss focus priority) from your list:
+
+🏆 Best 4 S Picks
+
 Zero (MC) – Cosmos ⭐
 Strongest overall pick. Top-tier single-target burst and scales extremely well for bosses.
 
