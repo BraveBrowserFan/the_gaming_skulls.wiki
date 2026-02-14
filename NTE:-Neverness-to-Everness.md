@@ -49,6 +49,7 @@ High AoE clear + boss burst
 ----
 
 🔥 Top 4 DPS Picks
+
 1️⃣ Zero (MC) – Cosmos Element
 
 Extremely strong burst potential
