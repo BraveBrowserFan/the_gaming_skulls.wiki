@@ -18,6 +18,8 @@ Nanally is one of the strongest Anima DPS with multi-hit combos + time stop dama
 
 If you're picking the best 4 S-tier overall (with boss focus priority) from your list:
 
+-----
+
 🏆 Best 4 S Picks
 
 Zero (MC) – Cosmos ⭐
@@ -38,12 +40,13 @@ Hotori – Solid but slightly behind Lacrimosa in overall impact.
 
 Fadia / Nanally – More utility/support oriented than raw S-tier boss damage.
 
-
 Buff + follow-ups stack insane damage during Esper cycles
 
 High AoE clear + boss burst
 
 👉 Probably the strongest general DPS comp right now.
+
+----
 
 🔥 Top 4 DPS Picks
 1️⃣ Zero (MC) – Cosmos Element
