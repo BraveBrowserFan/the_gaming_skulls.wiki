@@ -1,4 +1,4 @@
-https://imgs.search.brave.com/7w_8W-wdVtwiW2b3MAYvQJ-ZROwnj6Altpd7Tm819nw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aGVz/aG93LmNvbS93cC1j/b250ZW50L3RoZW1l/cy90aGVzaG93MjYv/aW1hZ2VzL3RzMjYv/ZGRlLXRlbXAta2V5/LXNtYWxsLmpwZw
+![MLB The Show 26](https://imgs.search.brave.com/7w_8W-wdVtwiW2b3MAYvQJ-ZROwnj6Altpd7Tm819nw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aGVz/aG93LmNvbS93cC1j/b250ZW50L3RoZW1l/cy90aGVzaG93MjYv/aW1hZ2VzL3RzMjYv/ZGRlLXRlbXAta2V5/LXNtYWxsLmpwZw)
 
 Players from Japan 🇯🇵 + Korea 🇰🇷 + Chinese Taipei 🇹🇼
 
