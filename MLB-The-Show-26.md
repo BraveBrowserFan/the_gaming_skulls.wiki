@@ -57,9 +57,6 @@ OF/Speed — Chun-Woong Lee 🇰🇷
 
 Utility Depth — Yu Chang 🇹🇼
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
 Player | Country | Mod Focus | Reason / Meta
 -- | -- | -- | --
 * Shohei Ohtani | 🇯🇵 | Two-Way Boost + Hitting/Power Mod | Already MVP-tier, mod for 99 OVR hitting + pitching stats
