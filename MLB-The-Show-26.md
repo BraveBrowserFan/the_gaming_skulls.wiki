@@ -62,18 +62,14 @@ Utility Depth — Yu Chang 🇹🇼
 <!--StartFragment--><html><head></head><body>
 Player | Country | Mod Focus | Reason / Meta
 -- | -- | -- | --
-Shohei Ohtani | 🇯🇵 | Two-Way Boost + Hitting/Power Mod | Already MVP-tier, mod for 99 OVR hitting + pitching stats
-Munetaka Murakami | 🇯🇵 | Power/Contact Mod | Max out HR, power vs L/R pitchers
-Seiya Suzuki | 🇯🇵 | Balanced Hitting Mod | Max contact + vision for WBC meta
-Masataka Yoshida | 🇯🇵 | Contact / Speed Mod | High average + defensive versatility
-Kang Baek-ho | 🇰🇷 | Power Mod | Left-handed corner power to crush righties
-Kim Hye-seong | 🇰🇷 | Speed / Contact | Lead-off potential / base-stealing meta
-Tsung-Che Cheng | 🇹🇼 | Contact Mod | Reliable MLB experience catcher stats
-Wang Po-Jung (bench) | 🇹🇼 | Power Mod | Pinch-hit home run threat
-Shugo Maki (bench) | 🇯🇵 | Contact Mod | Utility infielder with pinch-hit potential
-Chun-Woong Lee (bench) | 🇰🇷 | Speed + Defense Mod | Defensive sub / pinch runner
-Yu Chang (bench) | 🇹🇼 | Utility Mod | Emergency infielder / catcher depth
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+* Shohei Ohtani | 🇯🇵 | Two-Way Boost + Hitting/Power Mod | Already MVP-tier, mod for 99 OVR hitting + pitching stats
+* Munetaka Murakami | 🇯🇵 | Power/Contact Mod | Max out HR, power vs L/R pitchers
+* Seiya Suzuki | 🇯🇵 | Balanced Hitting Mod | Max contact + vision for WBC meta
+* Masataka Yoshida | 🇯🇵 | Contact / Speed Mod | High average + defensive versatility
+* Kang Baek-ho | 🇰🇷 | Power Mod | Left-handed corner power to crush righties
+* Kim Hye-seong | 🇰🇷 | Speed / Contact | Lead-off potential / base-stealing meta
+* Tsung-Che Cheng | 🇹🇼 | Contact Mod | Reliable MLB experience catcher stats
+* Wang Po-Jung (bench) | 🇹🇼 | Power Mod | Pinch-hit home run threat
+* Shugo Maki (bench) | 🇯🇵 | Contact Mod | Utility infielder with pinch-hit potential
+* Chun-Woong Lee (bench) | 🇰🇷 | Speed + Defense Mod | Defensive sub / pinch runner
+* Yu Chang (bench) | 🇹🇼 | Utility Mod | Emergency infielder / catcher depth
