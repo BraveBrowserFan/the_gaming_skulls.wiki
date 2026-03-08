@@ -2,88 +2,57 @@
 
 Players from Japan 🇯🇵 + Korea 🇰🇷 + Chinese Taipei 🇹🇼
 
-⭐ Starting Lineup (Best Overall Talent)
+🌏 99 OVR East Asia Dream Team — Updated Full Roster
+⭐ Starting Lineup
 
 CF — Jung Hoo Lee 🇰🇷
-➡ Elite contact + speed = perfect leadoff hitter
 
 SS — Ha-Seong Kim 🇰🇷
-➡ Defense + clutch hitting + base running
 
-DH — Shohei Ohtani 🇯🇵 ⭐
-➡ Best overall player; power + pitching flexibility
+DH — Shohei Ohtani 🇯🇵
 
 3B — Munetaka Murakami 🇯🇵
-➡ Massive home run power threat
 
 RF — Seiya Suzuki 🇯🇵
-➡ Balanced power + contact hitting
 
 LF — Masataka Yoshida 🇯🇵
-➡ High batting average consistency
 
 1B — Kang Baek-ho 🇰🇷
-➡ Left-handed power bat
 
 2B — Kim Hye-seong 🇰🇷
-➡ Speed + defense + small ball value
 
-C — Yu Chang 🇹🇼
-➡ MLB experience + defensive reliability
+C — Tsung-Che Cheng 🇹🇼
 
-🔥 Starting Rotation (Strikeout Dominance)
+🧢 Starting Rotation
 
-SP1 — Roki Sasaki 🇯🇵 ⭐
-➡ 100+ mph fastball + devastating splitter
+SP1 — Roki Sasaki 🇯🇵
 
 SP2 — Yoshinobu Yamamoto 🇯🇵
-➡ Elite control + movement
 
 SP3 — Yusei Kikuchi 🇯🇵
-➡ Lefty matchup advantage
 
 SP4 — Ko Young-pyo 🇰🇷
-➡ Reliable KBO veteran arm
 
 SP5 — Hiroya Miyagi 🇯🇵
-➡ High stamina + control pitching
 
-🔥 Bullpen (Late Game Lockdown)
+🔥 Bullpen
 
-Closer — Tomoyuki Sugano 🇯🇵
+CL — Tomoyuki Sugano 🇯🇵
 
-Setup — Yang Hyeon-jong 🇰🇷
+SU — Yang Hyeon-jong 🇰🇷
 
-Setup — Chen Wei-Yin 🇹🇼
+SU — Chen Wei-Yin 🇹🇼
 
-🌏 Bench Players (East Asia Mix — Depth + Clutch Substitutes)
+LR — Shota Imanaga 🇯🇵 ⭐ Replacement for Darvish
 
-These bench players add speed, defense flexibility, and late-game power hitting without repeating starters.
+LR — Tzu-Wei Lin 🇹🇼
 
-🟢 Utility / Contact Hitters
+🟢 Bench Players
 
-Tzu-Wei Lin 🇹🇼
-➡ Switch-hitting utility defense + pinch hit value
+UT — Shugo Maki 🇯🇵
 
-Shugo Maki 🇯🇵
-➡ Solid contact bat + infield versatility
+PH — Wang Po-Jung 🇹🇼
 
-🔴 Power Bat Bench Options
+OF/Speed — Chun-Woong Lee 🇰🇷
 
-Wang Po-Jung 🇹🇼
-➡ Pure power hitter off the bench
-
-Chun-Woong Lee 🇰🇷
-➡ Left-handed power vs righty pitchers
-
-🔵 Speed / Defense Late Game Substitutes
-
-Tae-In Won 🇰🇷
-➡ Can be used for defensive substitutions + emergency pitching
-
-⭐ Best Bench Strategy
-
-✅ Use Lin + Maki → contact and small-ball offense
-✅ Use Wang Po-Jung → pinch-hit home run threat
-✅ Use Lee → late inning power vs tired pitchers
-
+Utility Depth — Yu Chang 🇹🇼
