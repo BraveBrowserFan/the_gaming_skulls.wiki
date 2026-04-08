@@ -1,5 +1,83 @@
 [Splitgate Arena Reloaded - News](https://www.splitgate.com/news)
 
+🟦 Arena maps (main 4v4 / classic modes)
+
+These are the core competitive maps:
+
+Abyss
+Academy
+Bypass
+Core
+Eden
+Frontier
+Grit
+Hammerhead
+Karman Station
+Oasis
+Ozone
+Runway
+Stadium
+Terra 13
+Trihard
+Simulation variants (smaller / remix-style maps)
+Simulation Anomaly
+Simulation Charlie
+Simulation Divide
+Simulation Faceoff
+Simulation Hectic
+Simulation Moshpit
+🟥 Onslaught maps (big 24-player modes)
+
+These are much larger, more open:
+
+Drought
+Fracture
+Glacier
+Inferno
+Outskirts
+Sanctum
+______
+
+🎮 Main mode categories
+
+The game is split into 3 big types of modes:
+
+Arena (8 players) → core multiplayer
+Onslaught (24 players) → large-scale (currently disabled)
+Battle Royale / Arena Royale → survival-style (partially replaced/updated)
+🟦 Arena modes (MAIN modes you’ll actually play)
+
+These are the core competitive and casual playlists:
+
+🔫 Slayer / objective modes
+Deathmatch (FFA & Team Deathmatch)
+Domination (capture zones)
+King of the Hill (hold one zone)
+Hotzone (stand in zone to score)
+Takedown (team elimination style)
+⚽ Objective / unique modes
+Splitball (like Halo Oddball / sports hybrid)
+Firecracker (plant/defuse bomb-style)
+Graffiti (capture portal walls for points)
+🎉 Party / casual modes (in playlists)
+
+These rotate or appear in playlists:
+
+Gun Game
+Shotty Snipers
+Team SWAT
+Fiesta / random weapons
+Big Head Snipers / Speed Bats (modifiers)
+🟥 Onslaught modes (BIG TEAM – currently disabled)
+
+These were large chaotic modes (not always active):
+
+Onslaught Deathmatch (multi-team fights like 3v3v3)
+Onslaught Domination
+Onslaught Hotzone
+Onslaught Graffiti
+__________________
+
 Faction
 
 Aeros
@@ -103,17 +181,15 @@ Game Modes
 
 I Play 
 
-* Classic Arena
-* Classic Takedown
+* Arena (No Portals)
 * Domination
+* King of the Hill
 * Splitball
 * Team Deathmatch
----------
-* King of the Hill
-* FFA Deathmatch
-* Arena (No Portals)
-* Team Fiesta
 * Team Swat
+---------
+* FFA Deathmatch
+* Team Fiesta
 * Shotty Snipers
 * FFA Gun Game
 * Ranked Arena
