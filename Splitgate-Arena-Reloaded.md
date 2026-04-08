@@ -4,39 +4,50 @@
 
 These are the core competitive maps:
 
-Abyss
-Academy
-Bypass
-Core
-Eden
-Frontier
-Grit
-Hammerhead
-Karman Station
-Oasis
-Ozone
-Runway
-Stadium
-Terra 13
-Trihard
+* Abyss
+* Academy
+* Bypass
+* Core
+* Eden
+* Frontier
+* Grit
+* Hammerhead
+* Karman Station
+* Oasis
+* Ozone
+* Runway
+* Stadium
+* Terra 13
+* Trihard
+
 Simulation variants (smaller / remix-style maps)
-Simulation Anomaly
-Simulation Charlie
-Simulation Divide
-Simulation Faceoff
-Simulation Hectic
-Simulation Moshpit
+* Simulation Anomaly
+* Simulation Charlie
+* Simulation Divide
+* Simulation Faceoff
+* Simulation Hectic
+* Simulation Moshpit
+
 🟥 Onslaught maps (big 24-player modes)
 
 These are much larger, more open:
 
-Drought
-Fracture
-Glacier
-Inferno
-Outskirts
-Sanctum
+* Drought
+* Fracture
+* Glacier
+* Inferno
+* Outskirts
+* Sanctum
 ______
+
+Mode | Best Guns
+-- | --
+* TDM / general | AR + SMG
+* Domination / KOTH | LMG + Shotgun
+* Splitball / Firecracker | SMG + Shotgun
+* Takedown | Carbine / Burst
+* Party modes | Mode-specific
+___________________________
 
 🎮 Main mode categories
 
