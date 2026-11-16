@@ -25,8 +25,9 @@ New Transmog appearance Salvage
 
 My Diablo 4 Builds
 
-[Warlock Max DPS Build](https://maxroll.gg/d4/planner/z09yyc0q)
-[Warlock Abyss Apocalypse Build](https://d4builds.gg/builds/abbf0489-e22e-4c65-8b7d-b7b976e9bbc4/?var=0)
+* [Warlock Max DPS Build](https://maxroll.gg/d4/planner/z09yyc0q)
+* [Warlock Abyss Apocalypse Build](https://d4builds.gg/builds/abbf0489-e22e-4c65-8b7d-b7b976e9bbc4/?var=0)
+
 Other Builds
 
 [Blazing Scream Warlock by Rob2628](https://d4builds.gg/builds/blazing-scream-warlock-endgame/?var=4)
